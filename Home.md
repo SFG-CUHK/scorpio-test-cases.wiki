@@ -1,6 +1,6 @@
 ## Welcome to the scorpio wiki!
 
-Scorpio is developed in [CUHK (Physics)](http://sfg.phy.cuhk.edu.hk/group_page/) to study of processes of star formation, planet formation, and galaxy evolution. It is a 2D/3D adaptive mesh-refinement (AMR) code parallelized with MPI. This code is equipped with variant grid-based HD/MHD Riemann solvers and Poisson solvers. It is especially suitable for studying self-gravitating, magnetized fluids in the Universe.
+Scorpio is developed in [CUHK (Physics)](http://sfg.phy.cuhk.edu.hk/group_page/) to study of processes of star formation, planet formation and galaxy evolution. It is a 2D/3D adaptive mesh-refinement (AMR) code parallelized with MPI. This code is equipped with variant grid-based HD/MHD Riemann solvers and Poisson solvers. It is especially suitable for studying self-gravitating, magnetized fluids in the Universe.
 
 ## Test Cases
 
